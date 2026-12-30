@@ -1,0 +1,6 @@
+id=pico_entitlement_bypass
+name=Pico Entitlement Bypass
+version=v1.0.0
+versionCode=1
+author=fitzypopper
+description=Disables the Matrix login/entitlement launch-kill for sideloaded VR apps on rooted Pico 4/Neo3. Re-applies patched entitlement config and the Matrix UID network block at boot.
